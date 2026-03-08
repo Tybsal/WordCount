@@ -1,0 +1,5 @@
+Hello, world! This is a test file.
+	Tab character here, next word is test123
+New line, with empty space  
+thi#,that is two words
+Last line: 123 456,789
